@@ -12,7 +12,7 @@ Welcome to the Study wiki!
 위키를 작성할 때 지켜야 할 규칙을 적어봅시다.
 ### 용어 목록
 * 용어1
-* 용어2
-* 용어 2-1
+* 용어2  
+  * 용어 2-1
 # 문서 링크
 [Test] (https://gitgub.com/agh9823//Study)
